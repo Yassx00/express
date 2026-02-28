@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore - Home</title>
+    <style>
+      /* --- General Body & Reset --- */
+      body {
+        background-color: #f4f4f9; /* A lighter, more modern background */
+        color: #333; /* Dark grey for better readability */
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+
+      /* --- Navigation Bar (From your code, with improvements) --- */
+      header {
+        background-color: #004a80;
+        padding: 15px 0;
+        text-align: center;
+        width: 100%;
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 1000; /* Ensures navbar stays on top */
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      }
+
+      nav a {
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 18px;
+        padding: 10px 20px;
+        margin: 0 10px;
+        border-radius: 5px;
+        transition: background-color 0.3s ease;
+      }
+
+      nav a:hover {
+        background-color: #005a9c;
+      }
+
+      nav a.active {
+        background-color: #007bff;
+        font-weight: bold;
+      }
+      
+      /* --- Main Content Area --- */
+      main {
+          padding-top: 80px; /* Offset content below the fixed header */
+      }
+
+      /* --- Hero Section --- */
+      .hero {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1517430816045-df4b7de11d1d?q=80&w=2071&auto=format&fit=crop');
+        background-size: cover;
+        background-position: center;
+        height: 60vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: white;
+        padding: 0 20px;
+      }
+      
+      .hero h1 {
+          font-size: 3.5em;
+          margin-bottom: 10px;
+      }
+
+      .hero p {
+          font-size: 1.5em;
+          margin-bottom: 30px;
+      }
+      
+      .cta-button {
+          background-color: #007bff;
+          color: white;
+          padding: 15px 30px;
+          text-decoration: none;
+          font-size: 1.1em;
+          border-radius: 5px;
+          transition: background-color 0.3s ease;
+      }
+      
+      .cta-button:hover {
+          background-color: #0056b3;
+      }
+      
+      /* --- Container for Sections --- */
+      .container {
+          max-width: 1200px;
+          margin: 40px auto;
+          padding: 20px;
+          text-align: center;
+      }
+      
+      h2 {
+          font-size: 2.5em;
+          margin-bottom: 40px;
+          color: #004a80;
+      }
+
+      /* --- Featured Products Section --- */
+      .product-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+          gap: 30px;
+      }
+      
+      .product-card {
+          background-color: white;
+          border-radius: 10px;
+          box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+          overflow: hidden;
+          text-align: left;
+          transition: transform 0.3s ease;
+      }
+
+      .product-card:hover {
+          transform: translateY(-5px);
+      }
+
+      .product-card img {
+          width: 100%;
+          height: 200px;
+          object-fit: cover;
+      }
+
+      .product-info {
+          padding: 20px;
+      }
+
+      .product-info h3 {
+          margin: 0 0 10px 0;
+          font-size: 1.2em;
+      }
+
+      .product-info p {
+          color: #666;
+          margin: 0 0 15px 0;
+          font-size: 1.1em;
+          font-weight: bold;
+      }
+
+      .add-to-cart-btn {
+          background-color: #28a745;
+          color: white;
+          border: none;
+          padding: 10px 15px;
+          width: 100%;
+          border-radius: 5px;
+          cursor: pointer;
+          font-size: 1em;
+          transition: background-color 0.3s ease;
+      }
+
+      .add-to-cart-btn:hover {
+          background-color: #218838;
+      }
+
+      /* --- Footer --- */
+      footer {
+          background-color: #343a40;
+          color: white;
+          text-align: center;
+          padding: 30px 0;
+          margin-top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="/" class="active">Home</a>
+        <a href="services">Our Services</a>
+        <a href="contact">Contact Us</a>
+      </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Welcome to TechStore</h1>
+            <p>Your one-stop shop for the latest gadgets and electronics.</p>
+            <a href="#featured" class="cta-button">Shop Now</a>
+        </section>
+
+        <section id="featured" class="container">
+            <h2>Featured Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://placehold.co/600x400/007bff/white?text=Laptop" alt="Laptop">
+                    <div class="product-info">
+                        <h3>UltraBook Pro X</h3>
+                        <p>$1,299.99</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://placehold.co/600x400/28a745/white?text=Smartphone" alt="Smartphone">
+                    <div class="product-info">
+                        <h3>Galaxy Phone S25</h3>
+                        <p>$999.99</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://placehold.co/600x400/dc3545/white?text=Headphones" alt="Headphones">
+                    <div class="product-info">
+                        <h3>Noise-Cancelling Headphones</h3>
+                        <p>$249.99</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://placehold.co/600x400/ffc107/black?text=Smartwatch" alt="Smartwatch">
+                    <div class="product-info">
+                        <h3>SmartWatch Series 9</h3>
+                        <p>$399.99</p>
+                        <button class="add-to-cart-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 TechStore. All Rights Reserved.</p>
+    </footer>
+
+  </body>
+</html>
